@@ -1379,6 +1379,272 @@ const PRODUCTS = [
       'Prenda versátil y elegante',
       'Consulta disponibilidad del color de tu preferencia'
     ]
+  },
+  // ─── ACTUALIZACIÓN DICIEMBRE 2026 ────────────────────────────────────────
+  {
+    id: 53,
+    slug: 'vestido-corto-tul-lentejuelas-espalda-cordones-cd2191008',
+    referencia: 'CD2191008',
+    nombre: 'Vestido Corto en Tul con Lentejuelas y Espalda de Cordones',
+    categoria: 'Vestidos',
+    precio: 329990,
+    imagen: 'imagenes/CD2191008.jpeg',
+    imagenes: [
+      'imagenes/CD2191008.jpeg',
+      'imagenes/CD2191008 espada.jpeg',
+      'imagenes/CD2191008 cortada.jpeg',
+      'imagenes/CD2191008 rosado.jpeg',
+      'imagenes/CD2191008 rosado espalda.jpeg'
+    ],
+    color: 'Azul Oscuro / Rosado',
+    colorHex: '#1B2A4A',
+    tallas: ['XS', 'S', 'M', 'L'],
+    disponibilidad: 'Consultar disponibilidad',
+    destacado: true,
+    badge: 'NUEVA COLECCIÓN',
+    fechaCarga: '2026-12-07',
+    descripcion: 'Vestido corto de fiesta en tul bordado con lentejuelas brillantes, disponible en azul oscuro y rosado. Cuenta con cuerpo tipo bustier de escote corazón, tirantes finos y espalda descubierta con lazada cruzada tipo corsé y falda evasé con vuelo.',
+    detalles: [
+      'Disponible en azul oscuro y rosado',
+      'Tejido en tul ligero con lentejuelas brillantes',
+      'Cuerpo estructurado tipo bustier con escote corazón',
+      'Espalda descubierta con tirantes cruzados y cordones ajustables',
+      'Falda corta evasé con caída fluida'
+    ]
+  },
+  {
+    id: 54,
+    slug: 'vestido-corto-strapless-lentejuelas-verde-claro-cd22156080',
+    referencia: 'CD22156080',
+    nombre: 'Vestido Corto Strapless de Lentejuelas con Drapeado Lateral',
+    categoria: 'Vestidos',
+    precio: 359990,
+    imagen: 'imagenes/CD22156080.jpeg',
+    imagenes: [
+      'imagenes/CD22156080.jpeg',
+      'imagenes/CD22156080 espalda.jpeg'
+    ],
+    color: 'Verde Claro',
+    colorHex: '#9CC5B0',
+    tallas: ['XS', 'S', 'M', 'L'],
+    disponibilidad: 'Consultar disponibilidad',
+    destacado: true,
+    badge: 'NUEVA COLECCIÓN',
+    fechaCarga: '2026-12-07',
+    descripcion: 'Vestido corto strapless en tono verde claro recubierto de lentejuelas luminosas. Presenta escote recto limpio, silueta ceñida con fruncido horizontal favorecedor y detalle lateral en cascada fluida, con espalda descubierta recta.',
+    detalles: [
+      'Escote strapless recto sin tirantes',
+      'Acabado integral en lentejuelas tono verde claro',
+      'Silueta ceñida con drapeado horizontal que estiliza',
+      'Detalle lateral en caída tipo cascada',
+      'Vistas frontal y posterior incluidas en galería'
+    ]
+  },
+  {
+    id: 55,
+    slug: 'vestido-largo-satinado-asimetrico-un-hombro-d126710',
+    referencia: 'D126710',
+    nombre: 'Vestido Largo Satinado Asimétrico de Un Hombro con Abertura',
+    categoria: 'Vestidos',
+    precio: 249990,
+    imagen: 'imagenes/D126710.jpeg',
+    imagenes: [
+      'imagenes/D126710.jpeg',
+      'imagenes/D126710 espalda.jpeg',
+      'imagenes/D126710 cortada.jpeg'
+    ],
+    color: 'Azul Grisáceo',
+    colorHex: '#6B849E',
+    tallas: ['XS', 'S', 'M', 'L'],
+    disponibilidad: 'Consultar disponibilidad',
+    destacado: true,
+    badge: 'NUEVA COLECCIÓN',
+    fechaCarga: '2026-12-07',
+    descripcion: 'Vestido largo de gala en satén fluido color azul grisáceo. Luce escote asimétrico de un solo hombro con pliegues drapeados en el torso y la cintura, falda cruzada con abertura frontal alta en la pierna y cierre posterior con cremallera invisible.',
+    detalles: [
+      'Tejido satinado de brillo elegante en tono azul grisáceo',
+      'Escote asimétrico de un hombro con drapeado suave',
+      'Cintura entallada con pliegues estilizados',
+      'Falda larga tipo envolvente con abertura frontal',
+      'Cremallera central invisible en la espalda'
+    ]
+  },
+  {
+    id: 56,
+    slug: 'vestido-largo-rojo-hombros-caidos-drapeado-d130990',
+    referencia: 'D130990',
+    nombre: 'Vestido Largo Rojo Escote Hombros Caídos con Drapeado',
+    categoria: 'Vestidos',
+    precio: 290000,
+    imagen: 'imagenes/D130990,.jpeg',
+    imagenes: [
+      'imagenes/D130990,.jpeg',
+      'imagenes/D130990.jpeg',
+      'imagenes/D130990 espalda.jpeg'
+    ],
+    color: 'Rojo',
+    colorHex: '#B81D2A',
+    tallas: ['XS', 'S', 'M', 'L'],
+    disponibilidad: 'Consultar disponibilidad',
+    destacado: true,
+    badge: 'NUEVA COLECCIÓN',
+    fechaCarga: '2026-12-07',
+    descripcion: 'Vestido largo de noche en color rojo intenso con escote corazón y tiras de hombros caídos que se unen en la espalda con elástico fruncido. Presenta drapeado diagonal en cintura y cadera que estiliza la silueta, falda larga entallada y cremallera posterior.',
+    detalles: [
+      'Escote corazón con diseño off-shoulder de hombros caídos',
+      'Banda posterior fruncida en espalda semiabierta',
+      'Drapeado diagonal en cintura y cadera',
+      'Falda larga de corte estilizado hasta el piso',
+      'Cierre posterior con cremallera oculta'
+    ]
+  },
+  {
+    id: 57,
+    slug: 'vestido-largo-vino-tinto-brillo-fruncido-d1223105',
+    referencia: 'D1223105',
+    nombre: 'Vestido Largo Vino Tinto con Brillo Sutil, Fruncido y Espalda Cruzada',
+    categoria: 'Vestidos',
+    precio: 229990,
+    imagen: 'imagenes/D1223105 ..jpeg',
+    imagenes: [
+      'imagenes/D1223105 ..jpeg',
+      'imagenes/D1223105.jpeg',
+      'imagenes/D1223105 espalda.jpeg'
+    ],
+    color: 'Vino Tinto',
+    colorHex: '#722F37',
+    tallas: ['XS', 'S', 'M', 'L'],
+    disponibilidad: 'Consultar disponibilidad',
+    destacado: true,
+    badge: 'NUEVA COLECCIÓN',
+    fechaCarga: '2026-12-07',
+    descripcion: 'Vestido largo en tono vino tinto con tejido de destellos sutiles. Presenta escote recto con tirantes finos que cruzan en una espalda descubierta con amarre de cordones, cuerpo fruncido en cintura y cadera, y abertura alta en la pierna.',
+    detalles: [
+      'Tejido en tono vino tinto con sutil acabado brillante',
+      'Escote recto con tirantes finos',
+      'Espalda descubierta con tiras cruzadas ajustables',
+      'Fruncido lateral y en cadera que moldea la figura',
+      'Falda larga con abertura frontal alta en pierna'
+    ]
+  },
+  {
+    id: 58,
+    slug: 'vestido-corto-amarillo-un-hombro-volantes-d1295808',
+    referencia: 'D1295808',
+    nombre: 'Vestido Corto Amarillo Asimétrico de Un Hombro con Doble Volante',
+    categoria: 'Vestidos',
+    precio: 189990,
+    imagen: 'imagenes/D1295808.jpeg',
+    imagenes: [
+      'imagenes/D1295808.jpeg',
+      'imagenes/D1295808 espalda.jpeg',
+      'imagenes/D1295808  cortado.jpeg',
+      'imagenes/D1295808 espalda cortado.jpeg'
+    ],
+    color: 'Amarillo',
+    colorHex: '#F4E285',
+    tallas: ['XS', 'S', 'M', 'L'],
+    disponibilidad: 'Consultar disponibilidad',
+    destacado: true,
+    badge: 'NUEVA COLECCIÓN',
+    fechaCarga: '2026-12-07',
+    descripcion: 'Vestido corto en tono amarillo pastel con diseño asimétrico de un hombro y nudo torcido central en el busto. Incorpora cuerpo entallado con fruncido en la cadera y falda corta vaporosa de doble volante.',
+    detalles: [
+      'Diseño asimétrico de un solo hombro con nudo en el busto',
+      'Cuerpo entallado con fruncido suave en cintura y cadera',
+      'Falda corta en doble capa de volantes fluidos',
+      'Tono amarillo suave luminoso',
+      'Galería completa con vistas frontal, posterior y detalles'
+    ]
+  },
+  {
+    id: 59,
+    slug: 'vestido-largo-rosa-palo-encaje-satin-d1310105',
+    referencia: 'D1310105',
+    nombre: 'Vestido Largo Rosa Palo con Cuerpo de Encaje y Falda Satinada',
+    categoria: 'Vestidos',
+    precio: 290000,
+    imagen: 'imagenes/D1310105.jpeg',
+    imagenes: [
+      'imagenes/D1310105.jpeg',
+      'imagenes/D1310105 espalda.jpeg',
+      'imagenes/D1310105 cortado.jpeg',
+      'imagenes/D1310105 espalda cortado.jpeg'
+    ],
+    color: 'Rosa Palo',
+    colorHex: '#D49B97',
+    tallas: ['XS', 'S', 'M', 'L'],
+    disponibilidad: 'Consultar disponibilidad',
+    destacado: true,
+    badge: 'NUEVA COLECCIÓN',
+    fechaCarga: '2026-12-07',
+    descripcion: 'Vestido largo elegante en tono rosa palo que combina cuerpo superior en encaje floral bordado con lentejuelas sutiles y tirantes espagueti regulables, junto a una falda larga satinada de pretina drapeada y cierre posterior con cremallera.',
+    detalles: [
+      'Cuerpo en encaje floral con sutiles lentejuelas al tono',
+      'Escote recto con tirantes finos regulables',
+      'Pretina drapeada en satén que enmarca la cintura',
+      'Falda larga de satén con caída fluida y estilizada',
+      'Cremallera central posterior'
+    ]
+  },
+  {
+    id: 60,
+    slug: 'vestido-largo-negro-strapless-malla-foulard-d13121050',
+    referencia: 'D13121050',
+    nombre: 'Vestido Largo Negro Strapless con Panel Translúcido y Foulard',
+    categoria: 'Vestidos',
+    precio: 290000,
+    imagen: 'imagenes/D13121050.jpeg',
+    imagenes: [
+      'imagenes/D13121050.jpeg',
+      'imagenes/D13121050 espalda.jpeg'
+    ],
+    color: 'Negro',
+    colorHex: '#1A1A1A',
+    tallas: ['XS', 'S', 'M', 'L'],
+    disponibilidad: 'Consultar disponibilidad',
+    destacado: true,
+    badge: 'NUEVA COLECCIÓN',
+    fechaCarga: '2026-12-07',
+    descripcion: 'Vestido largo de noche en color negro con escote strapless de nudo frontal torcido y panel de malla semitransparente en el abdomen. Incluye foulard negro al cuello con caídas largas por la espalda y falda fluida hasta el piso.',
+    detalles: [
+      'Escote strapless con busto drapeado y nudo central',
+      'Panel de malla negra semitransparente en cintura',
+      'Accesorio de foulard negro al cuello con caída posterior',
+      'Falda larga plisada de movimiento fluido',
+      'Vistas frontal y posterior incluidas en galería'
+    ]
+  },
+  {
+    id: 61,
+    slug: 'vestido-corto-halter-estructurado-v22406212',
+    referencia: 'V22406212',
+    nombre: 'Vestido Corto Halter Escote Corazón con Costuras Estructuradas',
+    categoria: 'Vestidos',
+    precio: 179990,
+    imagen: 'imagenes/V22406212 blanco.jpeg',
+    imagenes: [
+      'imagenes/V22406212 blanco.jpeg',
+      'imagenes/V22406212 blanco espada.jpeg',
+      'imagenes/V22406212 blanco zoom.jpeg',
+      'imagenes/V22406212 negro.jpeg',
+      'imagenes/V22406212 rojo.jpeg'
+    ],
+    color: 'Blanco / Negro / Rojo',
+    colorHex: '#FAF8F5',
+    tallas: ['XS', 'S', 'M', 'L'],
+    disponibilidad: 'Consultar disponibilidad',
+    destacado: true,
+    badge: 'NUEVA COLECCIÓN',
+    fechaCarga: '2026-12-07',
+    descripcion: 'Vestido corto de corte skater estructurado disponible en blanco, negro y rojo. Presenta escote corazón con tirantes halter al cuello, costuras verticales tipo corsetería que definen la silueta, falda evasé con vuelo y cremallera posterior.',
+    detalles: [
+      'Disponible en variantes de color blanco, negro y rojo',
+      'Escote corazón con diseño halter al cuello',
+      'Costuras verticales de corsetería que perfilan la cintura',
+      'Falda corta evasé estructurada con vuelo',
+      'Galería con vistas frontal, posterior, acercamiento y variantes de color'
+    ]
   }
 ];
 
