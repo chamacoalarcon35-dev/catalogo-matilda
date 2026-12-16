@@ -1645,6 +1645,154 @@ const PRODUCTS = [
       'Falda corta evasé estructurada con vuelo',
       'Galería con vistas frontal, posterior, acercamiento y variantes de color'
     ]
+  },
+  // ─── ACTUALIZACIÓN DICIEMBRE 2026 (II) ────────────────────────────────────
+  {
+    id: 62,
+    slug: 'bermuda-denim-azul-2060306',
+    referencia: '2060306',
+    nombre: 'Bermuda de Jean Azul Lavado',
+    categoria: 'Bermudas',
+    precio: 144990,
+    imagen: 'imagenes/2060306.png',
+    imagenes: [
+      'imagenes/2060306.png',
+      'imagenes/2060306 frente completa.png',
+      'imagenes/2060306 espalda.png',
+      'imagenes/2060306 espalda completa.png'
+    ],
+    color: 'Azul Denim',
+    colorHex: '#4A6FA5',
+    tallas: [],
+    disponibilidad: 'Consultar disponibilidad',
+    destacado: true,
+    badge: 'NUEVA COLECCIÓN',
+    fechaCarga: '2026-12-16',
+    descripcion: 'Bermuda de jean en tono azul denim con lavado clásico. Diseño de tiro medio-alto con cinco bolsillos funcionales, cierre frontal con botón metálico y corte recto relajado hasta por encima de la rodilla. Galería con vistas de detalle y cuerpo completo frontal y posterior.',
+    detalles: [
+      'Denim azul medio con lavado clásico',
+      'Diseño de cinco bolsillos con trabillas en pretina',
+      'Corte recto relajado largo bermuda',
+      'Vistas frontal, posterior y de cuerpo completo en galería',
+      'Consulta tallas y disponibilidad por WhatsApp'
+    ]
+  },
+  {
+    id: 63,
+    slug: 'top-halter-satinado-drapeado-b1730304',
+    referencia: 'B1730304',
+    nombre: 'Top Halter Satinado Drapeado Blanco, Dorado y Negro',
+    categoria: 'Tops',
+    precio: 129990,
+    imagen: 'imagenes/B1730304  blanco.png',
+    imagenes: [
+      'imagenes/B1730304  blanco.png',
+      'imagenes/B1730304  blanco espalda.png',
+      'imagenes/B1730304  dorado.png',
+      'imagenes/B1730304  negro.png'
+    ],
+    color: 'Blanco / Dorado / Negro',
+    colorHex: '#FFFFFF',
+    tallas: [],
+    disponibilidad: 'Consultar disponibilidad',
+    destacado: true,
+    badge: 'NUEVA COLECCIÓN',
+    fechaCarga: '2026-12-16',
+    descripcion: 'Top halter en satén fluido con escote drapeado tipo cascada y espalda descubierta con pretina posterior fruncida. Disponible en tres variantes de color: blanco, dorado y negro. Consulta disponibilidad de tallas y color al momento de tu pedido.',
+    detalles: [
+      'Disponible en blanco, dorado y negro',
+      'Tejido satinado suave con caída fluida',
+      'Escote halter con drapeado frontal en cascada',
+      'Espalda descubierta con banda inferior fruncida',
+      'Consulta tallas y disponibilidad por WhatsApp'
+    ]
+  },
+  {
+    id: 64,
+    slug: 'blusa-lencera-satinada-encaje-asimetrica-b17203190',
+    referencia: 'B17203190',
+    nombre: 'Blusa Lencera Satinada con Encaje y Bajo Asimétrico',
+    categoria: 'Blusas',
+    precio: 159990,
+    imagen: 'imagenes/B17203190.png',
+    imagenes: [
+      'imagenes/B17203190.png',
+      'imagenes/B17203190 blanca.png',
+      'imagenes/B17203190 segunda.png'
+    ],
+    color: 'Negro / Blanco',
+    colorHex: '#1A1A1A',
+    tallas: [],
+    disponibilidad: 'Consultar disponibilidad',
+    destacado: true,
+    badge: 'NUEVA COLECCIÓN',
+    fechaCarga: '2026-12-16',
+    descripcion: 'Blusa estilo lencero en satén fluido de tirantes finos con delicados insertos de encaje floral negro en escote, corte imperio y ruedo asimétrico en diagonal. Disponible en negro y blanco con encaje negro en contraste.',
+    detalles: [
+      'Disponible en negro y blanco con encaje negro',
+      'Tejido satinado suave con tirantes espagueti',
+      'Detalles de encaje floral en escote, busto y bajo',
+      'Ruedo asimétrico estilizador con caída lateral',
+      'Consulta tallas y disponibilidad por WhatsApp'
+    ]
+  },
+  {
+    id: 65,
+    slug: 'top-strapless-peplum-foulard-ct3710621231',
+    referencia: 'CT3710621231',
+    nombre: 'Top Strapless Peplum con Foulard Negro y Rojo',
+    categoria: 'Tops',
+    precio: 154990,
+    imagen: 'imagenes/CT37106212  negro.png',
+    imagenes: [
+      'imagenes/CT37106212  negro.png',
+      'imagenes/CT37106212 rojo.png',
+      'imagenes/CT37106212  rojo espalda.png'
+    ],
+    color: 'Negro / Rojo',
+    colorHex: '#1A1A1A',
+    tallas: [],
+    disponibilidad: 'Consultar disponibilidad',
+    destacado: true,
+    badge: 'NUEVA COLECCIÓN',
+    fechaCarga: '2026-12-16',
+    descripcion: 'Top strapless estructurado con escote corazón suave, silueta entallada con bajo peplum de vuelo sutil y accesorio de foulard al cuello con tiras largas en la espalda. Disponible en variantes de color negro y rojo.',
+    detalles: [
+      'Disponible en color negro y rojo',
+      'Escote strapless corazón con pinzas estructuradas',
+      'Bajo estilo peplum con abertura posterior',
+      'Incluye foulard al cuello con caídas largas en espalda',
+      'Consulta tallas y disponibilidad por WhatsApp'
+    ]
+  },
+  {
+    id: 66,
+    slug: 'corset-strapless-satinado-ct3640621151',
+    referencia: 'CT3640621151',
+    nombre: 'Corset Strapless Satinado Blanco, Dorado y Rosado',
+    categoria: 'Corsets',
+    precio: 149990,
+    imagen: 'imagenes/CT36406211 blanco.png',
+    imagenes: [
+      'imagenes/CT36406211 blanco.png',
+      'imagenes/CT36406211 dorado.png',
+      'imagenes/CT36406211 rosado.png'
+    ],
+    color: 'Blanco / Dorado / Rosado',
+    colorHex: '#FFFFFF',
+    tallas: [],
+    disponibilidad: 'Consultar disponibilidad',
+    destacado: true,
+    badge: 'NUEVA COLECCIÓN',
+    fechaCarga: '2026-12-16',
+    descripcion: 'Corset palabra de honor en satén luminoso con escote corazón suave y costuras verticales de corsetería que definen y estilizan la cintura. Disponible en tres tonos elegantes: blanco, dorado y rosado.',
+    detalles: [
+      'Disponible en blanco, dorado y rosado',
+      'Tejido satinado de brillo elegante',
+      'Escote strapless corazón estructurado',
+      'Costuras verticales tipo corsetería que definen la silueta',
+      'Consulta tallas y disponibilidad por WhatsApp'
+    ]
   }
 ];
 
