@@ -1271,26 +1271,30 @@ const PRODUCTS = [
     id: 49,
     slug: 'top-b173030',
     referencia: 'B173030',
-    nombre: 'Top Elegante de Silueta Definida',
+    nombre: 'Top Halter Satinado Drapeado Blanco, Dorado y Negro',
     categoria: 'Tops',
     precio: 129990,
     imagen: 'imagenes/B173030.jpeg',
     imagenes: [
-      'imagenes/B173030.jpeg'
+      'imagenes/B173030.jpeg',
+      'imagenes/B1730304  blanco.png',
+      'imagenes/B1730304  blanco espalda.png',
+      'imagenes/B1730304  dorado.png',
+      'imagenes/B1730304  negro.png'
     ],
-    color: 'Disponible',
-    colorHex: '#A0A0A0',
+    color: 'Blanco / Dorado / Negro',
+    colorHex: '#FFFFFF',
     tallas: ['XS', 'S', 'M', 'L'],
     disponibilidad: 'Disponible',
-    destacado: false,
+    destacado: true,
     badge: 'NUEVA COLECCIÓN',
     fechaCarga: '2026-11-18',
-    descripcion: 'Top de diseño elegante con silueta definida y acabados cuidados. Prenda femenina y versátil perfecta para múltiples looks. Consulta disponibilidad de tallas al momento de tu pedido.',
+    descripcion: 'Top halter en satén fluido con escote drapeado tipo cascada y espalda descubierta con pretina posterior fruncida. Disponible en tres variantes de color: blanco, dorado y negro. Consulta disponibilidad de tallas y color al momento de tu pedido.',
     detalles: [
-      'Diseño elegante con silueta definida',
-      'Acabados cuidados y femeninos',
-      'Tejido de caída suave',
-      'Prenda versátil para múltiples looks',
+      'Disponible en blanco, dorado y negro',
+      'Tejido satinado suave con caída fluida',
+      'Escote halter con drapeado frontal en cascada',
+      'Espalda descubierta con banda inferior fruncida',
       'Consulta disponibilidad por WhatsApp'
     ]
   },
@@ -1654,10 +1658,10 @@ const PRODUCTS = [
     nombre: 'Bermuda de Jean Azul Lavado',
     categoria: 'Bermudas',
     precio: 144990,
-    imagen: 'imagenes/2060306.png',
+    imagen: 'imagenes/2060306 frente completa.png',
     imagenes: [
-      'imagenes/2060306.png',
       'imagenes/2060306 frente completa.png',
+      'imagenes/2060306.png',
       'imagenes/2060306 espalda.png',
       'imagenes/2060306 espalda completa.png'
     ],
@@ -1674,36 +1678,6 @@ const PRODUCTS = [
       'Diseño de cinco bolsillos con trabillas en pretina',
       'Corte recto relajado largo bermuda',
       'Vistas frontal, posterior y de cuerpo completo en galería',
-      'Consulta tallas y disponibilidad por WhatsApp'
-    ]
-  },
-  {
-    id: 63,
-    slug: 'top-halter-satinado-drapeado-b1730304',
-    referencia: 'B1730304',
-    nombre: 'Top Halter Satinado Drapeado Blanco, Dorado y Negro',
-    categoria: 'Tops',
-    precio: 129990,
-    imagen: 'imagenes/B1730304  blanco.png',
-    imagenes: [
-      'imagenes/B1730304  blanco.png',
-      'imagenes/B1730304  blanco espalda.png',
-      'imagenes/B1730304  dorado.png',
-      'imagenes/B1730304  negro.png'
-    ],
-    color: 'Blanco / Dorado / Negro',
-    colorHex: '#FFFFFF',
-    tallas: [],
-    disponibilidad: 'Consultar disponibilidad',
-    destacado: true,
-    badge: 'NUEVA COLECCIÓN',
-    fechaCarga: '2026-12-16',
-    descripcion: 'Top halter en satén fluido con escote drapeado tipo cascada y espalda descubierta con pretina posterior fruncida. Disponible en tres variantes de color: blanco, dorado y negro. Consulta disponibilidad de tallas y color al momento de tu pedido.',
-    detalles: [
-      'Disponible en blanco, dorado y negro',
-      'Tejido satinado suave con caída fluida',
-      'Escote halter con drapeado frontal en cascada',
-      'Espalda descubierta con banda inferior fruncida',
       'Consulta tallas y disponibilidad por WhatsApp'
     ]
   },
