@@ -106,3 +106,15 @@ En [`js/config.js`](js/config.js) se preparó la estructura para integrar webhoo
 ## 🚀 Cómo Visualizar el Catálogo
 
 Simplemente haz doble clic sobre el archivo [`index.html`](index.html) en tu computador o súbelo a cualquier servicio de hosting (GitHub Pages, Vercel, Netlify o hosting tradicional).
+
+
+## Ejecución local del proyecto
+
+1. Descargar o clonar el repositorio.
+2. Abrir la carpeta en Visual Studio Code.
+3. Abrir el terminal integrado.
+4. Ejecutar:
+
+py -m http.server 5500
+
+5. Abrir http://localhost:5500 en el navegador.
